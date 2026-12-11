@@ -27,7 +27,8 @@ nav a:hover{
 
 /*section*/
 section{
-	width: 80%; /*視窗的80%*/
+	width: 95%; /*視窗的80%*/
+	max-width: 1500px;
 	margin: auto; /*物件置中*/
 }
 
